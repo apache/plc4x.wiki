@@ -20,6 +20,7 @@ It's probably also stuff we would be delighted to get help with. So if any of th
 # Drivers
 
 * Help port existing drivers from Java to Go and other supported languages.
+* Implement `passive mode` variants of our drivers
 
 # Tools
 
